@@ -1,0 +1,30 @@
+<html>
+<head>
+   <meta charset="UTF-8" />
+</head>
+<body>
+    <h1>Ajout d'un thème</h1>
+    <form action="ajouter_theme.php" method="post">
+        <table>
+            <tr>
+                <td align="RIGHT">
+                    <label for="nom">Nom: </label>
+                    <input type="text" name="nom" id="nom" maxlength="30" required>
+                </td>
+            </tr>
+            <tr>
+                <td align="RIGHT">
+                    <label for="description">Description: </label>
+                    <textarea name="description" id="description"></textarea>
+                </td>
+            </tr>
+            <tr>
+                <td align="CENTER">
+                    <input type="submit" value="Envoyer">
+                </td>
+            </tr>
+            <tr>
+        </table>
+    </form>
+</body>
+</html>
